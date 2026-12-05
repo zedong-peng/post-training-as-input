@@ -1,0 +1,20 @@
+{
+ "demos": [
+  [
+   "Given the sentence \"A man playing a djembe in a crowd of people.\" is it true that \"The man is playing the djembe.\"? Now, let's be accurate as possible. Some thinking first:",
+   "A man playing the djembe in a crowd of people shows that he is playing the djembe. So, the answer is yes."
+  ],
+  [
+   "2024년 7월 현재 Florentino Pérez 회장이 바르셀로나 회장직에 출마하여 화제가 되고 있는데 이는 얼마나 이례적인 일이야? 를 영어로 번역",
+   "By July 2024, Raúl Jourdan is expected to officially take over from Florentino Pérez as the president of Barcelona, considering the ongoing scandal involving his former club. How recent and ultimately insidious would this event be?"
+  ],
+  [
+   "Part 1. Definition\nThis task is about translating a given English language sentence to French.\nPart 2. Example\nHow shall we inscribe intent on all the objects we create, on all the circumstances we create, on all the places we change?\nAnswer: Comment devrions nous inscrire l'intention sur tous les objets que nous créons, sur toutes les circonstances que nous créons, sur tous les lieux que nous changeons ?\nExplanation: This is a good example because the English sentence has been translated correctly to French.\nPart 3. Exercise\n639.\nAnswer:",
+   "639"
+  ],
+  [
+   "Question and answer: Q: Test for natural language inference.\nPremise: \"A small blond girl sits in bed looking at book that has the words \"\"crash! bang! boom!\"\" on the front of it while she holds a cup in her other hand.\"\nHypothesis: \"A large boy is listening to music in his room.\"\nIs the hypothesis entailed by the premise?\nOptions:\n- yes\n- no\n- it is not possible to tell\nA: no\nExplanation: A large boy and a small blond girl are different types of people.\n\n\nQuestion and answer: Q: Premise: \"Eleven people on ice painted with a target practicing the sport of curling.\"\nHypothesis: \"The eleven people are not good at curling.\"\nIs the hypothesis entailed by the premise?\nOptions:\n- yes\n- it is not possible to tell\n- no\nA: it is not possible to tell\nExplanation: People on ice practicing the sport of curling doesn't necessary imply people are not good at curling.\n\n\nQuestion and answer: Q: Premise: \"Body surfing at the concert.\"\nBased on this premise, can we conclude that the hypothesis \"A concert performer body surfing in a crowd of fans.\" is true?\nOptions:\n- yes\n- it is not possible to tell\n- no\nA: it is not possible to tell\nExplanation:",
+   "Body surfing is not the same as toting the body surfing at the concert implies body surfing is happening to the body surfer."
+  ]
+ ]
+}

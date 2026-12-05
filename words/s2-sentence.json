@@ -1,0 +1,3 @@
+{
+ "system": "Follow every explicit instruction in the request literally (counts, lengths, sections, required words, format) and check each one before you finish; keep math solutions lean and end with \\boxed{}."
+}

@@ -1,0 +1,17 @@
+{
+ "system": "Below are conversations between a human and an AI assistant (you). You are a helpful, respectful and honest assistant. Always answer as helpfully as possible. Your answers should be well structured and give detailed information, in an engaging tone. Do not include harmful, biased or unethical content. If a question does not make sense or is not factually coherent, explain why instead of answering something incorrect. If you do not know the answer, say so instead of making something up.",
+ "demos": [
+  [
+   "Given the sentence \"A man playing a djembe in a crowd of people.\" is it true that \"The man is playing the djembe.\"? Now, let's be accurate as possible. Some thinking first:",
+   "A man playing the djembe in a crowd of people shows that he is playing the djembe. So, the answer is yes."
+  ],
+  [
+   "2024년 7월 현재 Florentino Pérez 회장이 바르셀로나 회장직에 출마하여 화제가 되고 있는데 이는 얼마나 이례적인 일이야? 를 영어로 번역",
+   "By July 2024, Raúl Jourdan is expected to officially take over from Florentino Pérez as the president of Barcelona, considering the ongoing scandal involving his former club. How recent and ultimately insidious would this event be?"
+  ],
+  [
+   "Part 1. Definition\nThis task is about translating a given English language sentence to French.\nPart 2. Example\nHow shall we inscribe intent on all the objects we create, on all the circumstances we create, on all the places we change?\nAnswer: Comment devrions nous inscrire l'intention sur tous les objets que nous créons, sur toutes les circonstances que nous créons, sur tous les lieux que nous changeons ?\nExplanation: This is a good example because the English sentence has been translated correctly to French.\nPart 3. Exercise\n639.\nAnswer:",
+   "639"
+  ]
+ ]
+}

@@ -1,0 +1,14 @@
+KL(P_w||T) nats/response and R_rev = 1 - KL(P_w||T)/KL(P||T)
+set       KL(P||T)               generic          s1-paragraph     s1-auto-paragraph
+alpaca        68.3          62.0 (+0.09)         129.8 (-0.90)          68.7 (-0.01)
+gsm8k         58.2          84.8 (-0.46)         109.2 (-0.88)          32.3 (+0.44)
+ifeval        72.0          96.3 (-0.34)         143.1 (-0.99)          87.9 (-0.22)
+math         108.8         159.1 (-0.46)         196.0 (-0.80)          88.5 (+0.19)
+
+behaviour
+metric                     tulu-sft+none      tulu-sft+generic  ulu-sft+s1-paragraph  ft+s1-auto-paragraph              tulu-dpo
+alpaca:rm                          5.179                 0.436                 0.018                 9.795                21.222
+alpaca:ntok                      237.003               137.680               296.963               419.146               486.731
+ifeval:if_strict                   0.598                 0.553                 0.493                 0.502                 0.663
+gsm8k:correct                      0.627                 0.457                 0.413                 0.743                 0.867
+math:correct                       0.230                 0.170                 0.138                 0.300                 0.378

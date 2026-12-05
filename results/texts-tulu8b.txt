@@ -1,0 +1,7 @@
+P=tulu-sft  T=tulu-dpo   D = KL(T||P) nats/response;  cells: R [95% CI]
+set            n       D            u-search-1
+p-dpo8b      300    27.7   -0.04 [-0.06,-0.01]
+alpaca       300    31.0     0.01 [-0.01,0.03]
+gsm8k        300    17.1      0.25 [0.23,0.27]
+ifeval       300    32.4   -0.11 [-0.14,-0.09]
+math         200    34.3     0.00 [-0.01,0.02]

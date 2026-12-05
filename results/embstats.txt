@@ -1,0 +1,8 @@
+1B SFT->DPO | T.train.jsonl p-dpo 388/3000=12.9% | T.hold.jsonl p-dpo 41/300=13.7% | T.test.jsonl alpaca 7/300=2.3% gsm8k 0/300=0.0% ifeval 12/300=4.0% math 21/200=10.5%
+8B SFT->DPO | T.train.jsonl p-dpo8b 334/3000=11.1% | T.hold.jsonl p-dpo8b 22/300=7.3% | T.test.jsonl alpaca 6/300=2.0% gsm8k 0/300=0.0% ifeval 6/300=2.0% math 31/200=15.5%
+32B SFT->DPO | T.train.jsonl p-dpo 156/1000=15.6% | T.hold.jsonl p-dpo 38/300=12.7% | T.test.jsonl alpaca 6/300=2.0% gsm8k 1/300=0.3% ifeval 8/300=2.7% math 28/200=14.0%
+1B DPO->RLVR1 | T.train.jsonl p-rlvr1 283/3000=9.4% | T.hold.jsonl p-rlvr1 31/300=10.3% | T.test.jsonl alpaca 8/300=2.7% gsm8k 4/300=1.3% ifeval 12/300=4.0% math 31/200=15.5%
+embedding (100352, 2048) vocab norm median 9.88
+soft16-lr3e-2 norms min 9.00 max 16.72
+soft16 distance to nearest token: min 8.82 max 15.25
+median nearest-neighbour distance of 5,000 random vocabulary tokens: 8.96

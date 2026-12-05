@@ -1,0 +1,31 @@
+runs/olmo/base-sft/T.hold.jsonl n 300 tokens 42897
+top 1%: share of D 0.1245
+   generic                closes +0.0261
+   basesft-urial-pre      closes +0.0726
+   basesft-urial          closes +0.0331
+   basesft-demo1          closes +0.0428
+   basesft-demo2          closes +0.0549
+   basesft-demo4          closes +0.0405
+   +soft16                closes +0.4174
+   +bias                  closes +0.3799
+   +lora64                closes +0.4436
+top 5%: share of D 0.3776
+   generic                closes +0.0096
+   basesft-urial-pre      closes +0.0380
+   basesft-urial          closes +0.0202
+   basesft-demo1          closes +0.0248
+   basesft-demo2          closes +0.0334
+   basesft-demo4          closes +0.0228
+   +soft16                closes +0.2572
+   +bias                  closes +0.2399
+   +lora64                closes +0.2966
+first token: share 0.0433
+   generic                first-token R -0.0830
+   basesft-urial-pre      first-token R -0.0084
+   basesft-urial          first-token R +0.0299
+   basesft-demo1          first-token R +0.1021
+   basesft-demo2          first-token R +0.1332
+   basesft-demo4          first-token R +0.0970
+   +soft16                first-token R +0.6834
+   +bias                  first-token R +0.6168
+   +lora64                first-token R +0.7367

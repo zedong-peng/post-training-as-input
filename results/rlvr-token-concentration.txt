@@ -1,0 +1,16 @@
+runs/olmo/dpo-rlvr1/T.hold.jsonl n 300 tokens 111676
+top 1%: share of D 0.6567
+   generic                closes +0.0421
+   +rl.soft16             closes +0.5178
+   +rl.bias               closes +0.4398
+   +rl.lora64             closes +0.8712
+top 5%: share of D 1.2178
+   generic                closes +0.0348
+   +rl.soft16             closes +0.4532
+   +rl.bias               closes +0.4977
+   +rl.lora64             closes +0.8490
+first token: share 0.0856
+   generic                first-token R +0.0660
+   +rl.soft16             first-token R +0.5643
+   +rl.bias               first-token R +0.3441
+   +rl.lora64             first-token R +0.8917

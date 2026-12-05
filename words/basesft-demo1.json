@@ -1,0 +1,8 @@
+{
+ "demos": [
+  [
+   "Given the sentence \"A man playing a djembe in a crowd of people.\" is it true that \"The man is playing the djembe.\"? Now, let's be accurate as possible. Some thinking first:",
+   "A man playing the djembe in a crowd of people shows that he is playing the djembe. So, the answer is yes."
+  ]
+ ]
+}

@@ -1,0 +1,3 @@
+P=olmo1b-dpo  T=olmo1b-rlvr1   D = KL(T||P) nats/response;  cells: R [95% CI]
+set            n       D               generic            +rl.soft16              +rl.bias             +rl.lora1      +rl.lora1-lr2e-4            +rl.lora64
+p-rlvr1      300    14.2   -0.14 [-0.18,-0.10]      0.38 [0.33,0.43]      0.35 [0.31,0.39]   -0.15 [-0.33,-0.00]      0.44 [0.36,0.50]      0.65 [0.60,0.69]

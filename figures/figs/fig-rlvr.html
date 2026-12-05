@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>fig-rlvr</title>
+<style>
+@font-face { font-family: "Figure Helvetica"; font-weight: 400; src: url(fonts/texgyreheros-regular.ttf) format("truetype"); }
+@font-face { font-family: "Figure Helvetica"; font-weight: 600 900; src: url(fonts/texgyreheros-bold.ttf) format("truetype"); }
+@font-face { font-family: "Latin Modern Math"; src: url(fonts/latinmodern-math.ttf) format("truetype"); }
+:root {
+  --ink: #1d1d1d;
+  --ink2: #444444;
+  --muted: #727272;
+  --rule: #cfcfcf;
+  --grid: #e8e8e8;
+  --blue-dark: #17427e;
+  --blue: #2f6db5;
+  --blue-light: #8fb6e6;
+  --blue-tint: #dce8f7;
+  --orange-dark: #b4481d;
+  --orange: #eb6834;
+  --orange-light: #f4b48c;
+  --gray: #8f8f8f;
+  --gray-light: #dcdcdc;
+  --font: "Figure Helvetica", "Latin Modern Math", sans-serif;
+}
+@page { size: 560px 600px; margin: 0; }
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html, body { margin: 0; padding: 0; background: #ffffff; }
+/* geometricPrecision: without it Chrome snaps each glyph to whole pixels at these sizes and the letter spacing comes out uneven */
+svg { display: block; width: 528px; height: auto; font-family: var(--font); text-rendering: geometricPrecision; }
+.p { font-size: 10.8px; fill: var(--ink); font-weight: 400; }
+.pl { font-size: 10.8px; fill: var(--ink); font-weight: 700; }
+.lab { font-size: 10.2px; fill: var(--ink2); font-weight: 400; }
+.tk { font-size: 9.2px; fill: var(--muted); font-weight: 400; }
+.val { font-size: 9.0px; font-weight: 400; }
+.ax { stroke: var(--rule); stroke-width: 0.9; fill: none; }
+.gr { stroke: var(--grid); stroke-width: 0.8; fill: none; }
+.zero { stroke: var(--muted); stroke-width: 0.9; stroke-dasharray: 2.5 2.5; fill: none; }
+.halo { paint-order: stroke; stroke: #ffffff; stroke-width: 3px; stroke-linejoin: round; }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 528 205" width="528" height="205">
+<text x="2" y="13" class="p"><tspan class="pl">(a)</tspan> Recovery along RLVR1 training, OLMo-2 1B</text>
+<text x="284" y="13" class="p"><tspan class="pl">(b)</tspan> Input vs. bias at 32.8k params</text>
+<line x1="36.0" y1="159.5" x2="214.0" y2="159.5" class="gr"/>
+<text x="31.0" y="162.7" text-anchor="end" class="tk">0.3</text>
+<line x1="36.0" y1="130.5" x2="214.0" y2="130.5" class="gr"/>
+<text x="31.0" y="133.7" text-anchor="end" class="tk">0.4</text>
+<line x1="36.0" y1="101.5" x2="214.0" y2="101.5" class="gr"/>
+<text x="31.0" y="104.7" text-anchor="end" class="tk">0.5</text>
+<line x1="36.0" y1="72.4" x2="214.0" y2="72.4" class="gr"/>
+<text x="31.0" y="75.6" text-anchor="end" class="tk">0.6</text>
+<line x1="36.0" y1="43.4" x2="214.0" y2="43.4" class="gr"/>
+<text x="31.0" y="46.6" text-anchor="end" class="tk">0.7</text>
+<line x1="41.7" y1="26.0" x2="41.7" y2="174.0" class="gr"/>
+<text x="41.7" y="186.0" text-anchor="middle" class="tk">9</text>
+<line x1="99.2" y1="26.0" x2="99.2" y2="174.0" class="gr"/>
+<text x="99.2" y="186.0" text-anchor="middle" class="tk">11</text>
+<line x1="156.6" y1="26.0" x2="156.6" y2="174.0" class="gr"/>
+<text x="156.6" y="186.0" text-anchor="middle" class="tk">13</text>
+<line x1="214.0" y1="26.0" x2="214.0" y2="174.0" class="gr"/>
+<text x="214.0" y="186.0" text-anchor="middle" class="tk">15</text>
+<line x1="36.0" y1="174.0" x2="214.0" y2="174.0" class="ax"/>
+<line x1="36.0" y1="26.0" x2="36.0" y2="174.0" class="ax"/>
+<text x="125.0" y="199.0" text-anchor="middle" class="tk">Distance from DPO, D (nats/resp.)</text>
+<text x="10" y="100.0" text-anchor="middle" transform="rotate(-90 10 100.0)" class="tk">KL recovery R(c)</text>
+<polyline points="57.2,53.3 107.2,51.0 182.1,54.7 192.5,58.2" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="3.5 2.5"/>
+<line x1="57.2" y1="72.4" x2="57.2" y2="34.1" stroke="var(--ink)" stroke-width="0.9" opacity="0.65"/>
+<circle cx="57.2" cy="53.3" r="2.8" fill="var(--ink)" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="107.2" y1="66.0" x2="107.2" y2="35.9" stroke="var(--ink)" stroke-width="0.9" opacity="0.65"/>
+<circle cx="107.2" cy="51.0" r="2.8" fill="var(--ink)" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="182.1" y1="66.9" x2="182.1" y2="42.5" stroke="var(--ink)" stroke-width="0.9" opacity="0.65"/>
+<circle cx="182.1" cy="54.7" r="2.8" fill="var(--ink)" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="192.5" y1="71.3" x2="192.5" y2="45.2" stroke="var(--ink)" stroke-width="0.9" opacity="0.65"/>
+<circle cx="192.5" cy="58.2" r="2.8" fill="var(--ink)" stroke="#ffffff" stroke-width="0.9"/>
+<text x="218.0" y="61.2" class="val" fill="var(--ink)">LoRA-64</text>
+<polyline points="57.2,67.5 107.2,113.9 182.1,136.6 192.5,136.6" fill="none" stroke="var(--blue)" stroke-width="1.6"/>
+<line x1="57.2" y1="82.3" x2="57.2" y2="52.7" stroke="var(--blue)" stroke-width="0.9" opacity="0.65"/>
+<circle cx="57.2" cy="67.5" r="2.8" fill="var(--blue)" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="107.2" y1="128.7" x2="107.2" y2="99.1" stroke="var(--blue)" stroke-width="0.9" opacity="0.65"/>
+<circle cx="107.2" cy="113.9" r="2.8" fill="var(--blue)" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="182.1" y1="149.3" x2="182.1" y2="123.8" stroke="var(--blue)" stroke-width="0.9" opacity="0.65"/>
+<circle cx="182.1" cy="136.6" r="2.8" fill="var(--blue)" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="192.5" y1="150.2" x2="192.5" y2="122.9" stroke="var(--blue)" stroke-width="0.9" opacity="0.65"/>
+<circle cx="192.5" cy="136.6" r="2.8" fill="var(--blue)" stroke="#ffffff" stroke-width="0.9"/>
+<text x="218.0" y="137.6" class="val" fill="var(--blue)">16 vecs</text>
+<polyline points="57.2,96.2 107.2,132.8 182.1,142.4 192.5,145.3" fill="none" stroke="var(--blue-light)" stroke-width="1.6"/>
+<line x1="57.2" y1="112.8" x2="57.2" y2="79.7" stroke="var(--blue-light)" stroke-width="0.9" opacity="0.65"/>
+<circle cx="57.2" cy="96.2" r="2.8" fill="var(--blue-light)" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="107.2" y1="146.7" x2="107.2" y2="118.9" stroke="var(--blue-light)" stroke-width="0.9" opacity="0.65"/>
+<circle cx="107.2" cy="132.8" r="2.8" fill="var(--blue-light)" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="182.1" y1="153.4" x2="182.1" y2="131.3" stroke="var(--blue-light)" stroke-width="0.9" opacity="0.65"/>
+<circle cx="182.1" cy="142.4" r="2.8" fill="var(--blue-light)" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="192.5" y1="156.0" x2="192.5" y2="134.5" stroke="var(--blue-light)" stroke-width="0.9" opacity="0.65"/>
+<circle cx="192.5" cy="145.3" r="2.8" fill="var(--blue-light)" stroke="#ffffff" stroke-width="0.9"/>
+<text x="218.0" y="154.3" class="val" fill="var(--blue-dark)">bias</text>
+<text x="64.2" y="62.6" class="val" fill="var(--blue-dark)">step 600</text>
+<text x="113.2" y="102.1" class="val" fill="var(--blue-dark)">1400</text>
+<text x="195.3" y="121.3" text-anchor="end" class="val" fill="var(--blue-dark)">2600</text>
+<line x1="394.4" y1="32.0" x2="394.4" y2="174.0" class="zero"/>
+<text x="394.4" y="186.0" text-anchor="middle" class="tk">0</text>
+<line x1="429.6" y1="32.0" x2="429.6" y2="174.0" class="gr"/>
+<text x="429.6" y="186.0" text-anchor="middle" class="tk">0.2</text>
+<line x1="464.7" y1="32.0" x2="464.7" y2="174.0" class="gr"/>
+<text x="464.7" y="186.0" text-anchor="middle" class="tk">0.4</text>
+<line x1="499.9" y1="32.0" x2="499.9" y2="174.0" class="gr"/>
+<text x="499.9" y="186.0" text-anchor="middle" class="tk">0.6</text>
+<line x1="368.0" y1="174.0" x2="514.0" y2="174.0" class="ax"/>
+<text x="441.0" y="199.0" text-anchor="middle" class="tk">Held-out test recovery R(c)</text>
+<rect x="368" y="21" width="7" height="5" fill="var(--blue)"/>
+<text x="378" y="26.5" class="val" fill="var(--ink2)">16 vecs</text>
+<rect x="418" y="21" width="7" height="5" fill="var(--blue-dark)"/>
+<text x="428" y="26.5" class="val" fill="var(--ink2)">bias</text>
+<line x1="455" y1="20" x2="455" y2="27" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="460" y="26.5" class="val" fill="var(--ink2)">LoRA-64</text>
+<text x="362" y="56" text-anchor="end" class="lab">RLVR1 IFEval</text>
+<rect x="394.4" y="46" width="54.5" height="6.8" fill="var(--blue)"/>
+<text x="451.9" y="52.0" class="val" fill="var(--blue)">0.31</text>
+<rect x="394.4" y="54.5" width="54.5" height="6.8" fill="var(--blue-dark)"/>
+<text x="451.9" y="60.4" class="val" fill="var(--blue-dark)">0.31</text>
+<line x1="489.4" y1="44" x2="489.4" y2="63" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="362" y="90" text-anchor="end" class="lab">RLVR1 GSM8K</text>
+<rect x="394.4" y="80" width="5.3" height="6.8" fill="var(--blue)"/>
+<text x="402.7" y="86.0" class="val" fill="var(--blue)">0.03</text>
+<rect x="394.4" y="88.5" width="65.1" height="6.8" fill="var(--blue-dark)"/>
+<text x="462.5" y="94.4" class="val" fill="var(--blue-dark)">0.37</text>
+<line x1="496.4" y1="78" x2="496.4" y2="97" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="362" y="124" text-anchor="end" class="lab">RLVR1 MATH</text>
+<rect x="394.4" y="114" width="7.0" height="6.8" fill="var(--blue)"/>
+<text x="404.4" y="120.0" class="val" fill="var(--blue)">0.04</text>
+<rect x="394.4" y="122.5" width="63.3" height="6.8" fill="var(--blue-dark)"/>
+<text x="454.7" y="128.4" text-anchor="end" class="val" fill="#ffffff">0.36</text>
+<line x1="463.0" y1="112" x2="463.0" y2="131" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="362" y="158" text-anchor="end" class="lab">Instruct MATH</text>
+<rect x="372.0" y="148" width="22.4" height="6.8" fill="var(--orange)"/>
+<polygon points="368.0,151.4 373.0,147.5 373.0,155.3" fill="var(--orange)"/>
+<text x="398.4" y="154.0" class="val" fill="var(--orange-dark)">&#8722;1.40</text>
+<rect x="394.4" y="156.5" width="61.6" height="6.8" fill="var(--blue-dark)"/>
+<text x="453.0" y="162.4" text-anchor="end" class="val" fill="#ffffff">0.35</text>
+<line x1="461.2" y1="146" x2="461.2" y2="165" stroke="var(--ink)" stroke-width="1.6"/>
+</svg>
+</body>
+</html>
